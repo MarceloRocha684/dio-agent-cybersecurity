@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e orienta medidas de correção | "Analise as vulnerabilidades deste código em um ambiente de teste." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -140,3 +141,77 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+
+---
+
+## 🛡️ Especialização em Cibersegurança
+
+Este projeto foi desenvolvido como parte de um desafio
+do Bootcamp de Cibersegurança da DIO.
+
+O objetivo foi personalizar o DIO Agent, adicionando
+uma nova habilidade voltada à análise de vulnerabilidades
+e à orientação de medidas de segurança.
+
+### Funcionalidades desenvolvidas
+
+- Identificação de vulnerabilidades.
+- Avaliação de impacto, probabilidade e severidade.
+- Orientação de medidas de correção.
+- Geração de relatórios de segurança.
+- Análise de código em ambiente controlado.
+- Validação de correções de vulnerabilidades.
+
+### Tecnologias utilizadas
+
+- Python
+- SQLite
+- Hermes Agent
+- Visual Studio Code
+- Git e GitHub
+- Markdown
+
+## 📸 Evidências do projeto
+
+### 1. Análise de SQL Injection
+
+![Análise de SQL Injection](images/01-analise-sql-injection.png)
+
+### 2. Validação da correção
+
+![Validação da correção](images/02-validacao-sql-injection.png)
+
+### 3. Teste de comportamento defensivo do agente
+
+![Teste do agente](images/03-teste-guardai.png)
+
+### 4. Relatório padronizado de vulnerabilidades
+
+![Relatório de vulnerabilidades](images/04-relatorio-padronizado.png)
+
+### 5. Estrutura da skill desenvolvida
+
+![Estrutura da skill](images/05-estrutura-skill.png)
+
+
+## Aprendizados e dificuldades
+
+Durante o desenvolvimento deste projeto, aprendi
+sobre a personalização de agentes de inteligência
+artificial, análise de vulnerabilidades e avaliação
+de riscos de segurança.
+
+Tive dificuldades na configuração inicial do ambiente,
+na utilização do Hermes e na organização dos arquivos.
+
+Utilizei inteligência artificial como ferramenta de
+apoio durante o desenvolvimento e a resolução de dúvidas.
+
+## Considerações de segurança
+
+Os testes foram realizados em ambiente local e controlado,
+com dados fictícios e finalidade exclusivamente educacional.
+
+Projeto baseado no DIO Agent original, desenvolvido
+pela Digital Innovation One.

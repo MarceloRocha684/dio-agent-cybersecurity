@@ -10,3 +10,40 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Credenciais e configuracoes privadas
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.hermes/
+
+# Ambiente Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuracoes locais do VS Code
+.vscode/
+
+# Segurança e arquivos locais
+.env
+.env.*
+*.pem
+*.key
+.hermes/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
